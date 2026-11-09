@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Netflix Auto Skip",
+  "version": "1.0",
+  "description": "Clica sozinho em Pular abertura, Pular recapitulação e Próximo episódio.",
+  "content_scripts": [
+    {
+      "matches": ["https://www.netflix.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
